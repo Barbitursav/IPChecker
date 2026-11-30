@@ -15,7 +15,7 @@ About the tool:
   
 - 2 PowerShell scripts and a Python script are in are in the pack, keep them in the same directory to let them run without an error:
   
-   - APIKeys.ps: Copying the API keys to the computer's memory as variables, I didn't want any hardcoded credentials in the script. Needed to run it one time before the IP_check.ps.                           Variables will stay in the memory until the shutdown of the computer.
+   - APIKeys.ps: Copying the API keys to the computer's memory as variables, I didn't want any hardcoded credentials in the script. Needed to run it one time before the IP_check.ps. Variables will stay in the memory until the shutdown of the computer.
    - IP_check.ps: Gives a GUI to the script to be a bit more user friendly. After running it, it will require the IP address, and there will be a Run button to run the python script.
    - ip_enrich.py: This is the thing doing the whole stuff.
  
